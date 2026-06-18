@@ -1,0 +1,18 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Nextflow runtime artifacts
+.nextflow/
+.nextflow.log*
+work/
+
+# Downloaded public data and large analysis objects
+data/
+results/**/*.h5ad
+results/**/*.h5
+results/nextflow_report.html
+results/pipeline_timeline.html
+
+# Keep compact portfolio outputs, reports, figures, and summary tables trackable.
