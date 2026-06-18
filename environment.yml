@@ -1,0 +1,23 @@
+name: spatial-transcriptomics
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10.7
+  - nextflow
+  - scanpy
+  - squidpy
+  - anndata
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - pyyaml
+  - jinja2
+  - pytest
+  - pip
+  - pip:
+      - leidenalg
+      - igraph

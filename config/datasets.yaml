@@ -1,0 +1,21 @@
+datasets:
+  colon_cancer_demo:
+    disease_area: colorectal cancer
+    platform: 10x Visium
+    species: human
+    tissue: colon tumor
+    source: 10x Genomics public datasets
+    visium_dir: /path/to/spaceranger/outs
+    biological_question: >
+      Which spatial domains capture tumor, immune, stromal, and proliferative
+      programs, and do these programs form interpretable tissue neighborhoods?
+  breast_cancer_demo:
+    disease_area: breast cancer
+    platform: 10x Visium
+    species: human
+    tissue: breast tumor
+    source: 10x Genomics public datasets
+    visium_dir: data/10x/V1_Breast_Cancer_Block_A_Section_1/outs
+    biological_question: >
+      Are immune-enriched and stromal-enriched regions spatially separated from
+      epithelial tumor programs, and which genes mark these niches?

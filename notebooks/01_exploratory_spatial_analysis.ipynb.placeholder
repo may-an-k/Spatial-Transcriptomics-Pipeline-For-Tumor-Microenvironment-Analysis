@@ -1,0 +1,11 @@
+Replace this placeholder with a notebook that loads results from the pipeline and produces narrative figures for the README.
+
+Suggested sections:
+
+1. Load processed AnnData
+2. QC plots
+3. Spatial cluster map
+4. Marker gene spatial maps
+5. Spatially variable genes
+6. Program score maps
+7. Biological interpretation

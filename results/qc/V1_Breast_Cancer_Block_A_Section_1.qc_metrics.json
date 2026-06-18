@@ -1,0 +1,14 @@
+{
+  "sample_id": "V1_Breast_Cancer_Block_A_Section_1",
+  "spots_before_filtering": 3798,
+  "spots_after_filtering": 3798,
+  "genes": 36601,
+  "median_counts": 20761.5,
+  "median_genes": 6026.5,
+  "median_mito_pct": 3.503652572631836,
+  "filters": {
+    "min_counts": 500,
+    "min_genes": 200,
+    "max_mito_pct": 25.0
+  }
+}

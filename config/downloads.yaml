@@ -1,0 +1,29 @@
+datasets:
+  visium_human_breast_cancer:
+    title: "Human Breast Cancer, Visium Spatial Gene Expression"
+    source: "10x Genomics public datasets"
+    source_page: "https://www.10xgenomics.com/datasets"
+    sample_id: "V1_Breast_Cancer_Block_A_Section_1"
+    platform: "10x Visium Spatial Gene Expression"
+    species: "Human"
+    disease_state: "Breast cancer"
+    spaceranger_version: "1.1.0"
+    files:
+      filtered_feature_bc_matrix:
+        url: "https://cf.10xgenomics.com/samples/spatial-exp/1.1.0/V1_Breast_Cancer_Block_A_Section_1/V1_Breast_Cancer_Block_A_Section_1_filtered_feature_bc_matrix.h5"
+        output_name: "filtered_feature_bc_matrix.h5"
+        required: true
+      spatial:
+        url: "https://cf.10xgenomics.com/samples/spatial-exp/1.1.0/V1_Breast_Cancer_Block_A_Section_1/V1_Breast_Cancer_Block_A_Section_1_spatial.tar.gz"
+        output_name: "spatial.tar.gz"
+        required: true
+        extract: true
+      web_summary:
+        url: "https://cf.10xgenomics.com/samples/spatial-exp/1.1.0/V1_Breast_Cancer_Block_A_Section_1/V1_Breast_Cancer_Block_A_Section_1_web_summary.html"
+        output_name: "web_summary.html"
+        required: false
+      analysis:
+        url: "https://cf.10xgenomics.com/samples/spatial-exp/1.1.0/V1_Breast_Cancer_Block_A_Section_1/V1_Breast_Cancer_Block_A_Section_1_analysis.tar.gz"
+        output_name: "analysis.tar.gz"
+        required: false
+        extract: true
